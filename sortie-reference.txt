@@ -1,0 +1,140 @@
+
+>>> Nouvelle commande
+Ajouté : Espresso S
+  + Espresso S, extra shot
+Refusé : pas de chantilly sur un Espresso
+Refusé : l'espresso n'existe qu'en taille S
+=============== CAFÉ DU CAMPUS ===============
+Commande A001 - 8h
+1. Espresso S, extra shot                     2,50 €
+----------------------------------------------
+TOTAL                                         2,50 €
+Sans contact
+==============================================
+
+>>> Nouvelle commande
+Ajouté : Latte L
+  + Latte L, sirop caramel
+  + Latte L, lait d'avoine, sirop caramel
+  + Latte L, lait d'avoine, sirop vanille, sirop caramel
+  + Latte L, lait d'avoine, sirop vanille, sirop caramel x2
+Refusé : 3 sirops maximum
+  + Latte L, lait d'avoine, sirop vanille, sirop caramel x2, cannelle
+Refusé : lait d'avoine déjà ajouté
+Ajouté : Thé M
+Refusé : pas d'extra shot dans un Thé
+  + Thé M, lait d'avoine
+Refusé : montant insuffisant (5,00 € pour 9,60 €)
+=============== CAFÉ DU CAMPUS ===============
+Commande A002 - 9h
+1. Latte L, lait d'avoine, sirop vanille, sirop caramel x2, cannelle   6,10 €
+2. Thé M, lait d'avoine                       3,50 €
+----------------------------------------------
+TOTAL                                         9,60 €
+Espèces 20,00 €, rendu 10,40 €
+==============================================
+
+>>> Nouvelle commande
+Refusé : aucune boisson dans le panier
+Ajouté : Latte Caramel Avoine M (signature)
+Refusé : une recette signature ne se modifie pas
+Ajouté : Mocha L (signature)
+Ajouté : Cappuccino Vanille S (signature)
+Refusé : boisson inconnue FRAPPUCCINO
+Refusé : l'allongé n'existe pas en taille L
+Ajouté : Allongé M
+  + Allongé M, extra shot
+  + Allongé M, extra shot x2
+Refusé : 2 extra shots maximum
+=============== CAFÉ DU CAMPUS ===============
+Commande A003 - 12h
+1. Latte Caramel Avoine M (signature)         4,60 €
+2. Mocha L (signature)                        4,90 €
+3. Cappuccino Vanille S (signature)           3,30 €
+4. Allongé M, extra shot x2                   3,90 €
+----------------------------------------------
+TOTAL                                        16,70 €
+Carte bancaire
+==============================================
+
+>>> Nouvelle commande
+Ajouté : Chocolat chaud L
+  + Chocolat chaud L, chantilly
+Refusé : pas d'extra shot dans un Chocolat chaud
+Refusé : rupture de sirop caramel
+Ajouté : Cappuccino M
+Refusé : rupture de sirop caramel
+  + Cappuccino M, sirop vanille
+Ajouté : Mocha S (signature)
+Ajouté : Thé S
+=============== CAFÉ DU CAMPUS ===============
+Commande A004 - 15h - HAPPY HOUR
+1. Chocolat chaud L, chantilly                3,72 €
+2. Cappuccino M, sirop vanille                3,36 €
+3. Mocha S (signature)                        4,00 €
+4. Thé S                                      2,00 €
+----------------------------------------------
+dont happy hour                              -2,02 €
+TOTAL                                        13,08 €
+Carte bancaire
+==============================================
+
+>>> Nouvelle commande
+Ajouté : Latte L
+  + Latte L, chantilly
+Ajouté : Latte L
+Refusé : rupture de chantilly
+Refusé : supplément inconnu PAILLETTES
+Ajouté : Cappuccino L
+  + Cappuccino L, lait d'avoine
+Ajouté : Chocolat chaud M
+Refusé : rupture de chantilly
+Refusé : rupture de stock pour la recette LATTE_CARAMEL_AVOINE
+Refusé : taille inconnue XL
+Ajouté : Thé M
+Refusé : 5 boissons maximum par commande
+Refusé : plafond sans contact de 20 € dépassé
+Refusé : moyen de paiement inconnu PAYPAL
+=============== CAFÉ DU CAMPUS ===============
+Commande A005 - 17h
+1. Latte L, chantilly                         5,00 €
+2. Latte L                                    4,40 €
+3. Cappuccino L, lait d'avoine                4,60 €
+4. Chocolat chaud M                           3,50 €
+5. Thé M                                      3,00 €
+----------------------------------------------
+TOTAL                                        20,50 €
+Carte bancaire
+==============================================
+Refusé : panier vide
+
+>>> Nouvelle commande
+Refusé : panier vide
+Refusé : rupture de stock pour la recette LATTE_CARAMEL_AVOINE
+Refusé : rupture de stock pour la recette MOCHA
+Ajouté : Cappuccino S
+Refusé : rupture de chantilly
+Refusé : rupture de sirop caramel
+  + Cappuccino S, sirop vanille
+=============== CAFÉ DU CAMPUS ===============
+Commande A006 - 18h
+1. Cappuccino S, sirop vanille                3,60 €
+----------------------------------------------
+TOTAL                                         3,60 €
+Espèces 10,00 €, rendu 6,40 €
+==============================================
+
+=============== BILAN DE LA JOURNÉE ===============
+Commandes       : 6
+Chiffre d'aff.  : 65,98 €
+  Espresso               x1
+  Allongé                x1
+  Cappuccino             x3
+  Latte                  x3
+  Chocolat chaud         x2
+  Thé                    x3
+  Latte Caramel Avoine   x1
+  Mocha                  x2
+  Cappuccino Vanille     x1
+Stock restant   : avoine 2, vanille 4, caramel 0, chantilly 0
+===================================================
