@@ -37,6 +37,10 @@ refactoring-rattrapage/
 ### Commandes
 
 ```bash
+git clone git@github.com:KeligMartin/refactoring-rattrapage.git
+```
+
+```bash
 mvn compile
 ```
 
